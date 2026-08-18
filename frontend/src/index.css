@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #0f1115;
+  color: #eaeaea;
+}
+.app { max-width: 900px; margin: 0 auto; padding: 24px 16px 60px; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 8px; }
+h1 { font-size: 1.5rem; margin: 0; }
+.overall { font-size: 0.95rem; color: #9aa0a6; }
+.add-form { display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
+.add-form input[type="text"], .add-form input:not([type]) { flex: 1; min-width: 200px; }
+.add-form input, .add-form button { padding: 10px 12px; border-radius: 8px; border: 1px solid #2a2d34; background: #1a1d23; color: #eaeaea; }
+.add-form input[type="number"] { width: 80px; }
+.add-form button { background: #4f7cff; border: none; cursor: pointer; font-weight: 600; }
+.empty { color: #9aa0a6; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.card { background: #171a20; border: 1px solid #2a2d34; border-radius: 12px; padding: 16px; }
+.card-header { display: flex; justify-content: space-between; align-items: center; }
+.card-header h3 { margin: 0; font-size: 1.05rem; }
+.icon-btn { background: none; border: none; color: #6b7078; cursor: pointer; font-size: 1rem; }
+.percent-row { display: flex; justify-content: space-between; align-items: baseline; margin-top: 10px; }
+.percent { font-size: 1.6rem; font-weight: 700; }
+.percent.good { color: #4ade80; }
+.percent.bad { color: #f87171; }
+.fraction { color: #9aa0a6; font-size: 0.85rem; }
+.bar { position: relative; height: 8px; background: #2a2d34; border-radius: 4px; margin: 10px 0 14px; overflow: visible; }
+.bar-fill { height: 100%; border-radius: 4px; transition: width 0.3s; }
+.bar-fill.good { background: #4ade80; }
+.bar-fill.bad { background: #f87171; }
+.target-marker { position: absolute; top: -3px; width: 2px; height: 14px; background: #fbbf24; }
+.btn-row { display: flex; gap: 8px; margin-bottom: 8px; }
+.btn-row.secondary { margin-bottom: 0; }
+.btn { flex: 1; padding: 8px; border-radius: 8px; border: none; cursor: pointer; font-weight: 600; font-size: 0.85rem; }
+.btn.present { background: #1f3d2b; color: #4ade80; }
+.btn.absent { background: #3d1f1f; color: #f87171; }
+.btn.ghost { background: transparent; border: 1px solid #2a2d34; color: #9aa0a6; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.insight { margin-top: 10px; padding: 10px; background: #1a1d23; border-radius: 8px; font-size: 0.85rem; line-height: 1.4; }
+.drop { color: #f87171; }
